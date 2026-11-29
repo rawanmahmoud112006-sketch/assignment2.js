@@ -203,6 +203,28 @@
 
 
 
+// const student = {
+//     name:"ahmed",
+//     age:20,
+//     city: "cairo"
+// };
+// console.log(student.name);
+// console.log(student.age);
+// student.age=21;
+// student.grade="A"
+// console.log(student);
+
+
+
+
+// const user = {
+//     name: "rawan",
+//     address: "cairo, egypt"
+// };
+// const copy= user;
+// user.name="omar";
+// console.log(user);
+// console.log(copy);
 
 
 
@@ -210,6 +232,28 @@
 
 
 
+// const user ={
+//     name:"rawan",
+//     address: "cairo, egypt"
+// };
+// const copy = {...user};
+// user.name = "omar"
+// console.log(user);
+// console.log(copy);
+
+
+
+// const user ={
+//     name:"raneem",
+//     address:{
+//         city:"cairo"
+//     }
+// };
+// const copy = structuredClone(user);
+// user.name ="omar";
+// copy.address.city ="alex";
+// console.log(user);
+// console.log(copy);
 
 
 
